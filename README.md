@@ -1,7 +1,28 @@
 # SNHU Portfolio
-c++ portfolio for SNHU
+Portfolio for SNHU
 
-Project 3 -
+Operating Platforms - The Gaming Room - Design Document
+
+Briefly summarize The Gaming Room client and their software requirements. Who was the client? What type of software did they want you to design?
+The Gaming Room, a game company, was a client that had developed a game and wanted to expand that game to other platforms. They wanted us to design a crossplatform version of their game.
+
+What did you do particularly well in developing this documentation?
+I believe that everything execept maybe the last section was done very well.
+
+What about the process of working through a design document did you find helpful when developing the code?
+I found that the design document helped me keep project scope in mind while programming.
+
+If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+I would improve the last section, my recommendations, i think that discussing the section with the teacher may have helped me develop my recommendations into a better place. 
+
+How did you interpret the user’s needs and implement them into your software design? Why is it so important to consider the user’s needs when designing?
+I considered the multiplatform nature of the request when implementing my software design. It is important to consider the users needs when designing an application because if you dont consider all of the design requirements then you may end up giving the user something that is just not useable. 
+
+How did you approach designing software? What techniques or strategies would you use in the future to analyze and design a similar software application?
+I always carefully read through documentation, so I did the same with the requirements from the client and analyzed them to help me design the software. I would do the same with any future software design.
+
+
+C++ Project 3 -
 This code gives the user 4 options
 3 of them use data from itemList.txt and manipulates the data to be expressed in different ways. Including a new file, a histogram, and the specific amount of a certian item.
 The last option exits the program.
