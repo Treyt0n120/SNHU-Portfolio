@@ -1,4 +1,4 @@
-# cPlusPlus
+# SNHU Portfolio
 c++ portfolio for SNHU
 
 Project 3 -
