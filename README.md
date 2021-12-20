@@ -1,6 +1,17 @@
 # SNHU Portfolio
 Portfolio for SNHU
 
+Software Development Lifecycle
+
+How do I interpret user needs and implement them into a program? How does creating “user stories” help with this?
+Interpreting user needs and ensuring the implementation of said needs can be rather difficult, generally I always try to ensure that I have notes from disscussions with users and whoever the software is being made for. Creating user stories makes this process much easier, it turns "lose objectives" into concrete goals that need to be achieved and undergo multiple stages to ensure that the goals are met. 
+
+How do I approach developing programs? What agile processes do I hope to incorporate into my future development work?
+My approach to developing programs is kind of like already like an agile approach. Making features and then adding them together to get the sum of their parts. I hope that I can implement something like user stories for my future development work.
+
+What does it mean to be a good team member in software development?
+A good team member in software development is committed to creating the best software available. At the same time a developer needs to be open to constructive critisim as well as be willing to help others when they need it. Software development is not just one person behind a computer, it is a community working together to create something functional and innovative.
+
 Operating Platforms - The Gaming Room - Design Document
 
 Briefly summarize The Gaming Room client and their software requirements. Who was the client? What type of software did they want you to design?
