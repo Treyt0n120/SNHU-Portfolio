@@ -12,25 +12,17 @@ Maven seems like the most useful tool to use in the future.
 The assignment I would use as an example from this class is the final project.
 
 
-
-
-
-
-Data Structures and Algorithms
-
-What was the problem you were solving in the projects for this course?
-How did you approach the problem? Consider why data structures are important to understand.
-How did you overcome any roadblocks you encountered while going through the activities or project?
-How has your work on this project expanded your approach to designing software and developing programs?
-How has your work on this project evolved the way you write programs that are maintainable, readable, and adaptable?
-
-
-
-
-
-
-
-
+System Analysis and Design
+Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
+The DriverPass project was a project to design a system for DriverPass (a driver's education company) that enabled them to manage users, appointments, signups, and the education of individuals who bought their services. 
+What did you do particularly well?
+I believe that I understood the requirements and developed a design around those requirements particularly well.
+If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+I think that I would improve my work on the diagrams, I feel that they hit the mark, but just barely. Giving my diagrams more information would be helpful in the development proccess as well as in conveying the intentions of the system with the customer.
+How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?
+I interpreted the user's needs through my own experience and through what the interview with the company said, I implemented them by ensuring that I kept the user experience in consideration at all points in time. It is important to consdier the user's needs when designing so that you don't overlook something that seems like a common sense feature but was not discussed explicity.
+How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system?
+I approach designing software by being as analyitical as possible, at every step. Using diagrams is the technique that I will use in the future to analyze and design a system. Diagrams are helpful to everyone involved and can maintain a level of understanding between developers and their clients.
 
 
 
