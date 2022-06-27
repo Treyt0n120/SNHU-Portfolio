@@ -1,6 +1,21 @@
 # SNHU Portfolio
 Portfolio for SNHU
 
+Software Security
+
+Artemis Financial is a banking company, they require secure software to protect there buissness and their customers from malicious actors. They wanted me to address security concerns about there software, namely to review their code and assist in ensuring the security of their software.
+I was able to do functional testing and recommendations of encryption algorithm implementation particularly well. It is important to code securely to protect both the business and its customers from data leaks. A company's overall well being can be negatively impacted (the company can even be ended) by poor security within their software.
+The vulnerability assessment was very helpful in finding security concerns within the application especially within add-ons developed by third parties or that are open source. Without the assessment, it would be difficult if not impossible to identify the vulnerabilities within each. 
+The need to increase layers of security was approached by first questioning what security was in place and then identifying where there are weaknesses in order to suggest the most accurate and necessary improvements. I would use a list of main areas to review and maven (or a similar system) to assess weaknessses.
+I ran maven before and after refactoring to ensure that the code did not gain any vulnerabilites, I also reviewed the code by reading through it with a security focused mindset to ensure that I did not add any vulnerabilties to the software.
+Maven seems like the most useful tool to use in the future.
+The assignment I would use as an example from this class is the final project.
+
+
+
+
+
+
 Data Structures and Algorithms
 
 What was the problem you were solving in the projects for this course?
