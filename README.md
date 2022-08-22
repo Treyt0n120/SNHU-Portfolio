@@ -1,6 +1,17 @@
 # SNHU Portfolio
 Portfolio for SNHU
 
+Software Test Automation
+How can I ensure that my code, program, or software is functional and secure?
+I can ensure that my code is functional and secure through various testing techniques. Including static analysis and dynamic tests. Static analysis will provide me with an understanding of the code and allow me time to visually examine my code to ensure that it meets requirements without having any visually identifiable problems. Dynamic tests, especially unit and integration testing will provide information on what will work during run time and allow me to fix anything that does not produce expected results.
+
+How do I interpret user needs and incorporate them into a program?
+User needs are a huge part of developing a program. To interpret these user needs, it is imparative to understand the use case for the program and then take a look at things from the point of view of a user. Incorporating user needs into a program requires that I always keep in mind both the requirements of the project and how users are going to be interacting with the code. 
+
+How do I approach designing software?
+My approach to designing software is to ensure that all requirements are met, and then ensuring that use cases for the software are taken into consideration. Ensuring that the requirements are met allows me to deliver a product that meets functionality goals. While imagining use cases and different user scenarios grants me insight into how the software should function while live.
+
+
 Software Security
 
 Artemis Financial is a banking company, they require secure software to protect there buissness and their customers from malicious actors. They wanted me to address security concerns about there software, namely to review their code and assist in ensuring the security of their software.
