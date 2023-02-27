@@ -1,7 +1,25 @@
 # SNHU Portfolio
 Portfolio for SNHU
 
+Mobile Architecture and Programming
+
+Briefly summarize the requirements and goals of the app you developed. What user needs was this app designed to address?
+
+The app was a weight tracking app, where users login, can enter their weight, a goal weight, and update their weight when they choose. This application was designed to address the need for weight tracking.
+
+What screens and features were necessary to support user needs and produce a user-centered UI for the app? How did your UI designs keep users in mind? Why were your designs successful?
+The screens necessary were: Login, homepage, update goal, add weight, and permissions request. My UI Designs kept users in mind by ensuring that the app was functional and easy to navigate, additionally, my application was designed to be simple enough that any user can pick up and use the applicaiton. 
+
+How did you approach the process of coding your app? What techniques or strategies did you use? How could those be applied in the future?
+How did you test to ensure your code was functional? Why is this process important and what did it reveal?
+My approach to the process of coding my app was to ensure that I covered all the requirements while keeping the code as funcitonal and easy to read as possible. To this end, I kept the requirements open on my computer while coding and made sure to reference them whenever I started to feel scope creep or lost during the development process. I tested my coding using an emulator, this ensured that my code would work on a real device and that the code was functional overall.
+
+Considering the full app design and development process, from initial planning to finalization, where did you have to innovate to overcome a challenge?
+In what specific component from your mobile app were you particularly successful in demonstrating your knowledge, skills, and experience?
+I believe that I had to innovate to overcome numerous challenges throughout the development lifecycle of the application. Specifically, the listing of the previous weights was something that I needed to dynamically fill from information pulled from a database, this required things that I have personally never delt with before. 
+
 Software Test Automation
+
 How can I ensure that my code, program, or software is functional and secure?
 I can ensure that my code is functional and secure through various testing techniques. Including static analysis and dynamic tests. Static analysis will provide me with an understanding of the code and allow me time to visually examine my code to ensure that it meets requirements without having any visually identifiable problems. Dynamic tests, especially unit and integration testing will provide information on what will work during run time and allow me to fix anything that does not produce expected results.
 
