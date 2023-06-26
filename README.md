@@ -1,6 +1,21 @@
 # SNHU Portfolio
 Portfolio for SNHU
 
+
+Current/Emerging Trends in CS
+
+For this project, I implemented an intelligent agent for a maze game. Specifically, I implemented the deep Q-learning of the agent. 
+
+What do computer scientists do and why does it matter?
+Computer scientists leverage the tools computers offer to create solutions to problems and create tools for daily life. This matters more than ever since technology is becoming more and more ingrained in society. 
+
+How do I approach a problem as a computer scientist?
+As a computer scientist, it is important to approach a problem from an extremely logical point of view, that doesn't mean take out emotion. Instead, it means understanding the problem and generating a solution. The solution must then be broken down into parts as small as possible that are then used in conjunction to solve the problem.
+
+What are my ethical responsibilities to the end user and the organization?
+Ethical responsibilities are many in the field of computer science, from protecting private information to ensuring that the business's requirements are properly resolved. The main thing is to do the best you can by anyone involved (from the client to the user).
+
+
 Mobile Architecture and Programming
 
 Briefly summarize the requirements and goals of the app you developed. What user needs was this app designed to address?
