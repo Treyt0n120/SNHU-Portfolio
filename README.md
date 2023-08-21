@@ -2,6 +2,18 @@
 Portfolio for SNHU
 
 
+Comp Graphics and Visualization
+
+How do I approach designing software?
+This project has taught me a lot about software and preplanning. While the overall project was something that I could plan out, many of the exact numbers associated with the implementation are not plannable and required free-flowing modifications/implementation or planning at the moment. I think that it has helped me better understand what aspects of a project need to be planned out before the project is started and what needs to be worked on during the implementation of the overall plan.
+
+How do I approach developing programs?
+During the development of my 3D scene, I broke down a lot of the project into much smaller parts, for example the Urender function and the layout of the objects each had individual plans for implementation. Iteration played a key roll in developing my scene, small adjustments especially to the objects' locations were made over and over to perfect the positioning. 
+
+How can computer science help me in reaching my goals?
+While I don't believe that computational graphics will directly help me in reaching my goals, I do think that the skills required to develop the program (final project) are going to be very useful down the line.
+
+
 Current/Emerging Trends in CS
 
 For this project, I implemented an intelligent agent for a maze game. Specifically, I implemented the deep Q-learning of the agent. 
