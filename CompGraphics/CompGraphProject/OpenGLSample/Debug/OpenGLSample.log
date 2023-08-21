@@ -1,0 +1,12 @@
+﻿  Source.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22000.0\shared\minwindef.h(130,1): warning C4005: 'APIENTRY': macro redefinition
+C:\OpenGL\GLFW\include\GLFW\glfw3.h(123): message : see previous definition of 'APIENTRY'
+C:\Users\Wasabi\OneDrive\School\SNHU\CompGraph4\CompGraphProject\OpenGLSample\Source.cpp(332,28): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Wasabi\OneDrive\School\SNHU\CompGraph4\CompGraphProject\OpenGLSample\Source.cpp(457,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Wasabi\OneDrive\School\SNHU\CompGraph4\CompGraphProject\OpenGLSample\Source.cpp(458,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Wasabi\OneDrive\School\SNHU\CompGraph4\CompGraphProject\OpenGLSample\Source.cpp(462,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Wasabi\OneDrive\School\SNHU\CompGraph4\CompGraphProject\OpenGLSample\Source.cpp(463,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Wasabi\OneDrive\School\SNHU\CompGraph4\CompGraphProject\OpenGLSample\Source.cpp(465,14): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Wasabi\OneDrive\School\SNHU\CompGraph4\CompGraphProject\OpenGLSample\Source.cpp(466,14): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\Wasabi\OneDrive\School\SNHU\CompGraph4\CompGraphProject\OpenGLSample\Source.cpp(476,32): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  OpenGLSample.vcxproj -> C:\Users\Wasabi\OneDrive\School\SNHU\CompGraph4\CompGraphProject\Debug\OpenGLSample.exe
